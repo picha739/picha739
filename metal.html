@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galería Death Metal</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background: #0a0a0a;
+    color: #e0e0e0;
+    font-family: Arial, sans-serif;
+    min-height:100vh;
+}
+
+header{
+    text-align:center;
+    padding:40px 20px;
+    background: linear-gradient(to bottom, #111, #000);
+    border-bottom:2px solid #8b0000;
+}
+
+header h1{
+    font-size:3rem;
+    color:#b30000;
+    text-shadow:0 0 15px #ff0000;
+    letter-spacing:3px;
+}
+
+header p{
+    margin-top:10px;
+    color:#aaa;
+}
+
+.galeria{
+    width:90%;
+    max-width:1400px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:25px;
+}
+
+.album{
+    background:#111;
+    border:1px solid #300;
+    border-radius:10px;
+    overflow:hidden;
+    transition:0.3s;
+    box-shadow:0 0 10px rgba(255,0,0,0.15);
+}
+
+.album:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(255,0,0,0.5);
+}
+
+.album img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    display:block;
+}
+
+.info{
+    padding:15px;
+}
+
+.info h3{
+    color:#d10000;
+    margin-bottom:8px;
+}
+
+.info p{
+    color:#bbb;
+    font-size:0.9rem;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    border-top:1px solid #222;
+    color:#666;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>DEATH METAL ARCHIVE</h1>
+    <p>Colección de álbumes extremos</p>
+</header>
+
+<section class="galeria">
+
+    <div class="album">
+        <img src="https://m.media-amazon.com/images/I/81tEE2lXG4L.jpg" alt="Album 1">
+        <div class="info">
+            <h3>LEPROSY</h3>
+            <p>DEATH • 1988</p>
+        </div>
+    </div>
+
+    <div class="album">
+        <img src="https://m.media-amazon.com/images/I/91Y48ZzuRjL._UF894,1000_QL80_.jpg" alt="Album 2">
+        <div class="info">
+            <h3>EPITAPH</h3>
+            <p>NECROPHAGIST• 2000</p>
+        </div>
+    </div>
+
+    <div class="album">
+        <img src="https://m.media-amazon.com/images/I/A1Av9Lj35JL._UF1000,1000_QL80_.jpg" alt="Album 3">
+        <div class="info">
+            <h3>LEFT HAND PATH</h3>
+            <p>ENTOMBED • 1990</p>
+        </div>
+    </div>
+
+    <div class="album">
+        <img src="https://m.media-amazon.com/images/I/91MQ9plPTaL._UF894,1000_QL80_.jpg" alt="Album 4">
+        <div class="info">
+            <h3>SYMBOLIC</h3>
+            <p>DEATH • 1995</p>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    Death Metal Archive © 2026
+</footer>
+
+</body>
+</html>
